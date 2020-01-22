@@ -3,6 +3,7 @@
 ## Map Generation
 80% of tiles are dirt/rock/lava
 map chunks are 64x64, and the map is only 1 chunk wide
+we should only have 2 chunks loaded at any given time
 
 ### Mineral properties
 depth: the chunks this material can be found in
